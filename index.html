@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mahendra - Frontend Developer Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <h1>Portofolio Mahendra</h1>
+                </div>
+
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <div class="sidebar-menu" id="sidebarMenu">
+                    <div class="sidebar-header">
+                        <button class="close-btn" id="closeBtn">&times;</button>
+                    </div>
+                    <nav class="sidebar-nav">
+                        <a href="#home" class="sidebar-item">BERANDA</a>
+                        <a href="#about" class="sidebar-item">TENTANG SAYA</a>
+                        <a href="#passion" class="sidebar-item">PASSION SAYA</a>
+                        <a href="#education" class="sidebar-item">GALERI</a>
+                        <a href="#skills" class="sidebar-item">SKILLS SAYA</a>
+                        <a href="#contact" class="sidebar-item">KONTAK</a>
+                    </nav>
+                    <div class="sidebar-footer">
+                        <div class="sidebar-contact">
+                            <a href="https://wa.me/6282144058619" target="_blank" class="contact-link">
+                                <i class="fab fa-whatsapp"></i>
+                                <span class="contact-text">Contact</span>
+                                <span class="contact-number">+62 821-4405-8619</span>
+                            </a>
+                        </div>
+                        <div class="sidebar-follow">
+                            <p>Follow Me</p>
+                            <div class="sidebar-social">
+                                <a href="https://www.instagram.com/agus_mahendra_46/" target="_blank" class="social-icon-sidebar ig">
+                                    <i class="fab fa-instagram"></i>
+                                </a>
+                                <a href="https://www.facebook.com/agus.mahendra.120406" target="_blank" class="social-icon-sidebar fb">
+                                    <i class="fab fa-facebook"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h2 class="greeting">Halo, Saya Mahendra</h2>
+                    <p class="subtitle">Frontend Developer yang passionate tentang menciptakan web experiences yang indah dan responsif</p>
+                    <div class="hero-buttons">
+                        <a href="#contact" class="btn btn-primary">Hubungi Saya</a>
+                        <a href="#skills" class="btn btn-secondary">Lihat Skills</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="image-placeholder">
+                        <img src="profile.jpg" alt="Mahendra Profile Photo" class="profile-photo">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">Tentang Saya</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Nama saya <strong>Agus Mahendra</strong>, dan sering disapa <strong>Hendra</strong>. Saya berasal dari Bali.</p>
+                    <p>Saat ini saya sedang menempuh pendidikan di <strong>Universitas Primakara Bali</strong> dengan jurusan <strong>Teknik Informatika</strong>. Saya sangat tertarik dengan dunia teknologi dan saya ingin menjadi seorang <strong>Frontend Developer</strong> di masa depan.</p>
+                    <p>Saya adalah pribadi yang semangat belajar dan tertarik pada pengembangan web modern serta desain yang responsif. Saya percaya bahwa setiap detail dalam desain web memiliki dampak besar terhadap pengalaman pengguna.</p>
+                </div>
+                <div class="about-highlight">
+                    <div class="highlight-box">
+                        <h3>Passion Saya</h3>
+                        <p>Menciptakan antarmuka web yang tidak hanya indah secara visual, tetapi juga fungsional dan user-friendly.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="education">
+        <div class="container">
+            <h2 class="section-title">Pendidikan</h2>
+            <div class="education-grid">
+                <div class="education-card clickable-education" onclick="openModal('primakara')">
+                    <div class="education-card-image">
+                        <img src="primakara.jpg" alt="Universitas Primakara Bali" class="education-image">
+                        <div class="education-card-overlay">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Lihat Lokasi</span>
+                        </div>
+                    </div>
+                    <div class="education-card-content">
+                        <div class="education-badge">Universitas</div>
+                        <h3>Universitas Primakara Bali</h3>
+                        <p class="education-major">Teknik Informatika</p>
+                        <p class="education-description">Saat ini saya sedang menempuh pendidikan S1 di Universitas Primakara, Bali. Kampus ini fokus pada teknologi dan kewirausahaan.</p>
+                        <div class="education-meta">
+                            <span class="meta-item"><i class="fas fa-graduation-cap"></i> S1</span>
+                            <span class="meta-item"><i class="fas fa-map-pin"></i> Bali</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="education-card clickable-education" onclick="openModal('sma')">
+                    <div class="education-card-image">
+                        <img src="sma.jpg" alt="SMA 1 Dawan" class="education-image">
+                        <div class="education-card-overlay">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Lihat Lokasi</span>
+                        </div>
+                    </div>
+                    <div class="education-card-content">
+                        <div class="education-badge">Sekolah Menengah</div>
+                        <h3>SMA 1 Dawan</h3>
+                        <p class="education-major">Sekolah Menengah Atas</p>
+                        <p class="education-description">Sebelumnya saya bersekolah di SMA 1 Dawan. Sekolah ini memberikan dasar pendidikan saya.</p>
+                        <div class="education-meta">
+                            <span class="meta-item"><i class="fas fa-book"></i> SMA</span>
+                            <span class="meta-item"><i class="fas fa-map-pin"></i> Bali</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modals for Location -->
+    <div id="primakara-modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('primakara')">&times;</span>
+            <h2>Universitas Primakara Bali</h2>
+            <p class="modal-subtitle">Teknik Informatika</p>
+            <div class="modal-body">
+                <img src="primakara.jpg" alt="Universitas Primakara Bali" class="modal-image">
+                <div class="location-info">
+                    <h3><i class="fas fa-map-marker-alt"></i> Lokasi</h3>
+                    <p>Jl. Tukad Badung No.135, Renon, Denpasar Selatan, Kota Denpasar, Bali 80226</p>
+                    <a href="https://maps.google.com/?q=Universitas+Primakara+Bali" target="_blank" class="btn btn-primary">Buka di Google Maps</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="sma-modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('sma')">&times;</span>
+            <h2>SMA 1 Dawan</h2>
+            <p class="modal-subtitle">Sekolah Menengah Atas</p>
+            <div class="modal-body">
+                <img src="sma.jpg" alt="SMA 1 Dawan" class="modal-image">
+                <div class="location-info">
+                    <h3><i class="fas fa-map-marker-alt"></i> Lokasi</h3>
+                    <p>JL. RAYA GUNAKSA, Desa Gunaksa, Kecamatan Dawan, Kabupaten Bali, Bali</p>
+                    <a href="https://maps.google.com/?q=SMA+1+Dawan+Bali" target="_blank" class="btn btn-primary">Buka di Google Maps</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Skills & Expertise</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>HTML & CSS</h3>
+                    <p>Pengalaman kuat dalam membuat struktur dan styling halaman web modern dengan semantic HTML dan CSS3.</p>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-js-square"></i>
+                    </div>
+                    <h3>JavaScript</h3>
+                    <p>Mengembangkan fungsionalitas dinamis dan interaktif menggunakan JavaScript vanilla dan modern ES6+.</p>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-react"></i>
+                    </div>
+                    <h3>React</h3>
+                    <p>Membangun aplikasi web yang scalable dan performant dengan React dan component-based architecture.</p>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3>Tailwind CSS</h3>
+                    <p>Menggunakan Tailwind CSS untuk membangun UI yang konsisten, responsif, dan dapat dikustomisasi dengan cepat.</p>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Responsive Design</h3>
+                    <p>Merancang dan mengimplementasikan website yang responsif dan optimal di semua ukuran perangkat.</p>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-git-alt"></i>
+                    </div>
+                    <h3>Git & Version Control</h3>
+                    <p>Menggunakan Git untuk version control dan kolaborasi dalam pengembangan proyek web.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Hubungi Saya</h2>
+            <div class="contact-content">
+                <p class="contact-intro">Saya selalu terbuka untuk peluang baru dan diskusi tentang teknologi web. Hubungi saya melalui media sosial atau kontak langsung berikut:</p>
+                
+                <div class="contact-info">
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>WhatsApp</h4>
+                            <a href="https://wa.me/6282144058619" target="_blank">+62 821-4405-8619</a>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <a href="mailto:agusmahendra0806@gmail.com">agusmahendra0806@gmail.com</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="social-links">
+                    <h3>Follow Me</h3>
+                    <div class="social-icons">
+                        <a href="https://www.instagram.com/agus_mahendra_46/" target="_blank" class="social-icon">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://www.facebook.com/agus.mahendra.120406" target="_blank" class="social-icon">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                        <a href="https://wa.me/6282144058619" target="_blank" class="social-icon">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Mahendra. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
